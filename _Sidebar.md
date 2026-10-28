@@ -1,10 +1,10 @@
-### ARS Wiki
+### ARS-Wiki
 
-- [[Home]]
-- [[Connected Systems]]
+- [[Startseite|Home]]
+- [[Vernetzte Systeme|Connected Systems]]
 
-### Project
+### Projekt
 
-- [GitHub overview](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite)
-- [Community discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions)
-- [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)
+- [GitHub-Übersicht](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite)
+- [Community](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions)
+- [Veröffentlichungen](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)

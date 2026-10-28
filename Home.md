@@ -1,29 +1,17 @@
 # Advanced Realism Suite — Wiki
 
-**One suite. Connected systems. Real machinery.**
+**Mehr Realismus. Alles in einer Mod.**
 
-Welcome to the documentation hub for **Advanced Realism Suite (ARS)**, an integrated realism and immersion project for Farming Simulator 25.
+Hier findest du die Hintergrundinformationen zu **ARS** für den Landwirtschafts-Simulator 25. Der [Projektüberblick](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) erklärt die Idee; dieses Wiki beschreibt die Zusammenhänge und später die praktische Nutzung.
 
-The [main project page](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) is the introduction. **This wiki is for the details:** how the systems fit together, how to use them and what to consider when playing.
+## Einstieg
 
-## Start here
+- **[[Vernetzte Systeme|Connected Systems]]** — von der Maschinenbelastung über Verschleiß bis zur Werkstatt
 
-- **[[Connected Systems]]** — the design behind the integrated simulation, from driving and operating stress to wear and service
+## Dokumentation
 
-## Documentation as ARS grows
-
-This wiki will expand with practical, verified guidance about:
-
-- Installing and updating ARS
-- Vehicle behavior and driving physics
-- Wear, breakdowns, diagnostics and maintenance
-- Workshop and service interactions
-- Options, balancing and configuration
-- Multiplayer, savegame behavior and compatibility
-- Troubleshooting and known limitations
-
-These are documentation categories, **not a claim that every feature has already shipped**. Usage instructions will be published as real gameplay builds are tested.
+Mit dem Entwicklungsfortschritt folgen Anleitungen zu Fahrzeugphysik, Reparaturen, Einstellungen und Multiplayer. **Eine geplante Funktion ist noch keine veröffentlichte Funktion.**
 
 ## Community
 
-[Project overview](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) · [Discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions) · [Issues & suggestions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/issues/new/choose) · [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)
+[GitHub-Projekt](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) · [Diskussionen](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions) · [Fehler und Ideen](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/issues/new/choose) · [Veröffentlichungen](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)
