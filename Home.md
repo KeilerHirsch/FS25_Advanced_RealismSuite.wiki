@@ -1,10 +1,10 @@
-# Advanced Realms Suite — Wiki
+# Advanced Realism Suite — Wiki
 
 **One suite. Connected systems. Real machinery.**
 
-Welcome to the documentation hub for **Advanced Realms Suite (ARS)**, an integrated realism and immersion project for Farming Simulator 25.
+Welcome to the documentation hub for **Advanced Realism Suite (ARS)**, an integrated realism and immersion project for Farming Simulator 25.
 
-The [main project page](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite) is the introduction. **This wiki is for the details:** how the systems fit together, how to use them and what to consider when playing.
+The [main project page](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) is the introduction. **This wiki is for the details:** how the systems fit together, how to use them and what to consider when playing.
 
 ## Start here
 
@@ -26,4 +26,4 @@ These are documentation categories, **not a claim that every feature has already
 
 ## Community
 
-[Project overview](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite) · [Discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite/discussions) · [Issues & suggestions](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite/issues/new/choose) · [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite/releases)
+[Project overview](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite) · [Discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions) · [Issues & suggestions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/issues/new/choose) · [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)

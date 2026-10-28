@@ -5,6 +5,6 @@
 
 ### Project
 
-- [GitHub overview](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite)
-- [Community discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite/discussions)
-- [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite/releases)
+- [GitHub overview](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite)
+- [Community discussions](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/discussions)
+- [Releases](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite/releases)

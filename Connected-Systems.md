@@ -31,4 +31,4 @@ It is not a blanket guarantee of compatibility with every external mod. Compatib
 
 This page describes the **ARS product vision and system boundaries**, not a completed feature or compatibility checklist. Individual mechanics become documented user features after implementation and real-game verification.
 
-[← Back to Wiki Home](Home) · [ARS project page](https://github.com/KeilerHirsch/FS25_Advanced_RealmsSuite)
+[← Back to Wiki Home](Home) · [ARS project page](https://github.com/KeilerHirsch/FS25_Advanced_RealismSuite)
